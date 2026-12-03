@@ -1,0 +1,1843 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: trelby-es 2.4.16-es\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid ""
+"\n"
+"\n"
+"(Starting position was not at\n"
+"the beginning of the script.)"
+msgstr ""
+"\n"
+"\n"
+"(La posición inicial no estaba\n"
+"al principio del guion.)"
+
+msgid "     Lines: {} (%{} action), Pages: {} ({})"
+msgstr "     Líneas: {} ({}% acción), Páginas: {} ({})"
+
+msgid "  Draw rectangles around Note elements"
+msgstr "  Dibujar rectángulos alrededor de los elementos Nota"
+
+msgid " Insert character "
+msgstr " Insertar carácter "
+
+msgid " Replace all "
+msgstr " Reemplazar todo "
+
+msgid "&File"
+msgstr "&Archivo"
+
+msgid "&Find next"
+msgstr "&Buscar siguiente"
+
+msgid "&Replace"
+msgstr "&Reemplazar"
+
+msgid "&Save as..."
+msgstr "&Guardar como..."
+
+msgid "'${PAGE}' will be replaced by the page number."
+msgstr "'${PAGE}' se reemplazará por el número de página."
+
+msgid "(1 inch = 25.4 mm)"
+msgstr "(1 pulgada = 25,4 mm)"
+
+msgid "<<< Less"
+msgstr "<<< Menos"
+
+msgid "Abort something, e.g. selection, auto-completion, etc."
+msgstr "Cancelar la acción actual (selección, autocompletado, etc.)."
+
+msgid "About"
+msgstr "Acerca de"
+
+msgid "Act break"
+msgstr "Corte de acto"
+
+msgid "Action"
+msgstr "Acción"
+
+msgid "Action:"
+msgstr "Acción:"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Add table of contents"
+msgstr "Añadir índice de contenidos"
+
+msgid "Add to &global dictionary"
+msgstr "Añadir al diccionario g&lobal"
+
+msgid "Add to &script dictionary"
+msgstr "Añadir al diccionario del &guion"
+
+msgid "Adjust styles"
+msgstr "Ajustar estilos"
+
+msgid "Alignment:"
+msgstr "Alineación:"
+
+msgid "All files"
+msgstr "Todos los archivos"
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "Arguments:"
+msgstr "Argumentos:"
+
+msgid "Auto-capitalize i -> I"
+msgstr "Mayúscula automática i -> I (inglés)"
+
+msgid "Auto-capitalize sentences"
+msgstr "Mayúscula automática al inicio de oración"
+
+msgid "Auto-completion"
+msgstr "Autocompletado"
+
+msgid "Auto-completion background"
+msgstr "Fondo del autocompletado"
+
+msgid "Auto-completion enabled"
+msgstr "Autocompletado activado"
+
+msgid "Auto-completion foreground"
+msgstr "Texto del autocompletado"
+
+msgid ""
+"Auto-paginate interval in seconds:\n"
+" (0 = disable)"
+msgstr ""
+"Intervalo de paginado automático en segundos:\n"
+" (0 = desactivar)"
+
+msgid "Basic information"
+msgstr "Información básica"
+
+msgid "Bold"
+msgstr "Negrita"
+
+msgid "Bottom"
+msgstr "Inferior"
+
+msgid "Browse"
+msgstr "Examinar"
+
+msgid "Can't disable all output."
+msgstr "No se pueden desactivar todas las salidas."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Caps"
+msgstr "Mayúsculas"
+
+msgid "Center"
+msgstr "Centro"
+
+msgid "Change"
+msgstr "Cambiar"
+
+msgid "Change current element to the next style or create a new element."
+msgstr "Cambiar el elemento actual al estilo siguiente o crear uno nuevo."
+
+msgid "Change current element to the previous style."
+msgstr "Cambiar el elemento actual al estilo anterior."
+
+msgid "Change current element's style to act break."
+msgstr "Cambiar el estilo del elemento actual a corte de acto."
+
+msgid "Change current element's style to action."
+msgstr "Cambiar el estilo del elemento actual a acción."
+
+msgid "Change current element's style to character."
+msgstr "Cambiar el estilo del elemento actual a personaje."
+
+msgid "Change current element's style to dialogue."
+msgstr "Cambiar el estilo del elemento actual a diálogo."
+
+msgid "Change current element's style to note."
+msgstr "Cambiar el estilo del elemento actual a nota."
+
+msgid "Change current element's style to parenthetical."
+msgstr "Cambiar el estilo del elemento actual a acotación."
+
+msgid "Change current element's style to scene."
+msgstr "Cambiar el estilo del elemento actual a escena."
+
+msgid "Change current element's style to shot."
+msgstr "Cambiar el estilo del elemento actual a plano."
+
+msgid "Change current element's style to transition."
+msgstr "Cambiar el estilo del elemento actual a transición."
+
+msgid "Change global settings."
+msgstr "Cambiar la configuración global."
+
+msgid "Change script-specific settings."
+msgstr "Cambiar la configuración específica del guion."
+
+msgid "Change to next open script."
+msgstr "Cambiar al siguiente guion abierto."
+
+msgid "Change to previous open script."
+msgstr "Cambiar al guion abierto anterior."
+
+msgid "Change view mode to draft."
+msgstr "Cambiar el modo de vista a borrador."
+
+msgid "Change view mode to layout."
+msgstr "Cambiar el modo de vista a diseño de página."
+
+msgid "Change view mode to side by side."
+msgstr "Cambiar el modo de vista a lado a lado."
+
+msgid "Character"
+msgstr "Personaje"
+
+msgid "Character code: %d"
+msgstr "Código de carácter: %d"
+
+msgid "Character map"
+msgstr "Mapa de caracteres"
+
+msgid "Character name database"
+msgstr "Base de datos de nombres de personajes"
+
+msgid "Character report"
+msgstr "Informe de personajes"
+
+msgid "Characters to include:"
+msgstr "Personajes a incluir:"
+
+msgid "Characters with < 10 lines"
+msgstr "Personajes con menos de 10 líneas"
+
+msgid "Check script for errors before print, export or compare"
+msgstr "Comprobar errores en el guion antes de imprimir, exportar o comparar"
+
+msgid "Choose program"
+msgstr "Elegir programa"
+
+msgid "Choose scripts"
+msgstr "Elegir guiones"
+
+msgid "Clear"
+msgstr "Limpiar"
+
+msgid "Click on a character to select it."
+msgstr "Hacé clic en un carácter para seleccionarlo."
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Close\tCTRL-W"
+msgstr "Cerrar\tCTRL-W"
+
+msgid "Close Script"
+msgstr "Cerrar guion"
+
+msgid "Close the current script."
+msgstr "Cerrar el guion actual."
+
+msgid "Colors"
+msgstr "Colores"
+
+msgid "Combo"
+msgstr "Combo"
+
+msgid "Command"
+msgstr "Comando"
+
+msgid "Commands"
+msgstr "Comandos"
+
+msgid "Commands not listed in correct order"
+msgstr "Los comandos no están listados en el orden correcto"
+
+msgid "Commands:"
+msgstr "Comandos:"
+
+msgid "Common mark:"
+msgstr "Marca común:"
+
+msgid "Compare script"
+msgstr "Comparar guion"
+
+msgid "Compare scripts"
+msgstr "Comparar guiones"
+
+msgid "Compare two scripts."
+msgstr "Comparar dos guiones."
+
+msgid "Confidential"
+msgstr "Confidencial"
+
+msgid "Confirm"
+msgstr "Confirmar"
+
+msgid "Conflicting keys:"
+msgstr "Teclas en conflicto:"
+
+msgid "Continue?"
+msgstr "¿Continuar?"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copy (system)"
+msgstr "Copiar (sistema)"
+
+msgid "Copy selected text to the internal clipboard."
+msgstr "Copiar el texto seleccionado al portapapeles interno."
+
+msgid "Copy selected text to the system's clipboard, formatted."
+msgstr "Copiar el texto seleccionado al portapapeles del sistema, con formato."
+
+msgid "Copy selected text to the system's clipboard, unformatted."
+msgstr "Copiar el texto seleccionado al portapapeles del sistema, sin formato."
+
+msgid "Count"
+msgstr "Cantidad"
+
+msgid "Create a new element."
+msgstr "Crear un nuevo elemento."
+
+msgid "Create a new script."
+msgstr "Crear un nuevo guion."
+
+msgid ""
+"Currently set PDF viewer ({}) was not found.\n"
+"Change this in File/Settings/Change/Misc.\n"
+"\n"
+"Using the default PDF viewer instead:\n"
+"%s"
+msgstr ""
+"No se encontró el visor de PDF configurado ({}).\n"
+"Podés cambiarlo en Archivo/Configuración/Cambiar/Varios.\n"
+"\n"
+"Se usará el visor de PDF predeterminado:\n"
+"%s"
+
+msgid "Cursor"
+msgstr "Cursor"
+
+msgid "Cut"
+msgstr "Cortar"
+
+msgid "Cut selected text to internal clipboard."
+msgstr "Cortar el texto seleccionado al portapapeles interno."
+
+msgid "Default items:"
+msgstr "Elementos predeterminados:"
+
+msgid "Default script directory"
+msgstr "Carpeta predeterminada de guiones"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Delete elements"
+msgstr "Eliminar elementos"
+
+msgid "Delete the character behind the cursor."
+msgstr "Borrar el carácter anterior al cursor."
+
+msgid "Delete the character under the cursor, or selected text."
+msgstr "Borrar el carácter bajo el cursor o el texto seleccionado."
+
+msgid "Description:"
+msgstr "Descripción:"
+
+msgid "Dialogue"
+msgstr "Diálogo"
+
+msgid "Dialogue chart"
+msgstr "Gráfico de diálogos"
+
+msgid "Direction"
+msgstr "Dirección"
+
+msgid "Directory to save in:"
+msgstr "Carpeta donde guardar:"
+
+msgid "Display"
+msgstr "Pantalla"
+
+msgid "Don't save"
+msgstr "No guardar"
+
+msgid "Down"
+msgstr "Abajo"
+
+msgid "Draft"
+msgstr "Borrador"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Element contains lines with different line types (BUG)."
+msgstr "El elemento contiene líneas de distintos tipos (ERROR INTERNO)."
+
+msgid "Element type"
+msgstr "Tipo de elemento"
+
+msgid "Element type '{}' can not follow type '{}'."
+msgstr "El tipo de elemento '{}' no puede seguir al tipo '{}'."
+
+msgid "Element types to delete:"
+msgstr "Tipos de elemento a eliminar:"
+
+msgid "Element:"
+msgstr "Elemento:"
+
+msgid "Elements"
+msgstr "Elementos"
+
+msgid "Empty line (contains only spaces)."
+msgstr "Línea vacía (contiene solo espacios)."
+
+msgid "Empty line."
+msgstr "Línea vacía."
+
+msgid "Empty lines / 10 before:"
+msgstr "Líneas vacías / 10 antes:"
+
+msgid "Empty lines / 10 between:"
+msgstr "Líneas vacías / 10 entre:"
+
+msgid "Empty lines after headers:"
+msgstr "Líneas vacías tras encabezados:"
+
+msgid "Empty parenthetical."
+msgstr "Acotación vacía."
+
+msgid "Enter creates"
+msgstr "Enter crea"
+
+msgid "Enter page number ({} - {}):"
+msgstr "Ingresá el número de página ({} - {}):"
+
+msgid "Enter scene number ({} - {}):"
+msgstr "Ingresá el número de escena ({} - {}):"
+
+msgid "Entry"
+msgstr "Entrada"
+
+msgid "Error"
+msgstr "Error"
+
+msgid ""
+"Error creating configuration directory\n"
+"'{}': {}"
+msgstr ""
+"Error al crear la carpeta de configuración\n"
+"'{}': {}"
+
+msgid "Error loading file '{}': Decompression failed"
+msgstr "Error al cargar el archivo '{}': falló la descompresión"
+
+msgid "Error loading file '{}': {}"
+msgstr "Error al cargar el archivo '{}': {}"
+
+msgid ""
+"Error loading file:\n"
+"\n"
+"{}"
+msgstr ""
+"Error al cargar el archivo:\n"
+"\n"
+"{}"
+
+msgid "Error loading name database: {}"
+msgstr "Error al cargar la base de datos de nombres: {}"
+
+msgid "Error loading quotes: {}"
+msgstr "Error al cargar las citas: {}"
+
+msgid "Error opening name database."
+msgstr "Error al abrir la base de datos de nombres."
+
+msgid "Error parsing file: {}"
+msgstr "Error al analizar el archivo: {}"
+
+msgid "Error writing file '{}': {}"
+msgstr "Error al escribir el archivo '{}': {}"
+
+msgid "Error writing temporary PDF file: {}"
+msgstr "Error al escribir el archivo PDF temporal: {}"
+
+msgid "Exit"
+msgstr "Salir"
+
+msgid "Exit fullscreen"
+msgstr "Salir de pantalla completa"
+
+msgid "Export"
+msgstr "Exportar"
+
+msgid "Export script"
+msgstr "Exportar guion"
+
+msgid "Export the current script."
+msgstr "Exportar el guion actual."
+
+msgid "File"
+msgstr "Archivo"
+
+msgid ""
+"File '{}'\n"
+"does not appear to be a valid TrueType font."
+msgstr ""
+"El archivo '{}'\n"
+"no parece ser una fuente TrueType válida."
+
+msgid "File contains only empty lines."
+msgstr "El archivo solo contiene líneas vacías."
+
+msgid "File doesn't contain any screenplay lines."
+msgstr "El archivo no contiene líneas de guion."
+
+msgid ""
+"File doesn't seem to be a proper\n"
+"screenplay file."
+msgstr ""
+"El archivo no parece ser un archivo\n"
+"de guion válido."
+
+msgid "File has no content."
+msgstr "El archivo no tiene contenido."
+
+msgid ""
+"File has too few lines to be a valid\n"
+"screenplay file."
+msgstr ""
+"El archivo tiene muy pocas líneas para ser\n"
+"un guion válido."
+
+msgid "File is empty."
+msgstr "El archivo está vacío."
+
+msgid "File is not a valid .fadein file."
+msgstr "El archivo no es un archivo .fadein válido."
+
+msgid "File is not a valid Celtx script file."
+msgstr "El archivo no es un archivo de guion Celtx válido."
+
+msgid "File to import"
+msgstr "Archivo a importar"
+
+msgid "File to open"
+msgstr "Archivo a abrir"
+
+msgid "File too large: {}"
+msgstr "Archivo demasiado grande: {}"
+
+msgid ""
+"File uses fileformat version '{}',\n"
+"which is not supported by this version\n"
+"of the program."
+msgstr ""
+"El archivo usa la versión de formato '{}',\n"
+"que no es compatible con esta versión\n"
+"del programa."
+
+msgid "File:"
+msgstr "Archivo:"
+
+msgid "Filename prefix:"
+msgstr "Prefijo del nombre de archivo:"
+
+msgid "Filename to export as"
+msgstr "Nombre de archivo para exportar"
+
+msgid "Filename to save as"
+msgstr "Guardar archivo como"
+
+msgid "Files"
+msgstr "Archivos"
+
+msgid "Find & Replace"
+msgstr "Buscar y reemplazar"
+
+msgid "Find && Replace"
+msgstr "Buscar y reemplazar"
+
+msgid "Find / Replace"
+msgstr "Buscar / Reemplazar"
+
+msgid "Find next error"
+msgstr "Buscar siguiente error"
+
+msgid "Find next error in the current script."
+msgstr "Buscar el siguiente error en el guion actual."
+
+msgid "Find what:"
+msgstr "Buscar:"
+
+msgid ""
+"Font '{}'\n"
+"does not allow embedding in its license terms.\n"
+"You may encounter problems using this font embedded."
+msgstr ""
+"La licencia de la fuente '{}'\n"
+"no permite incrustarla.\n"
+"Podrías tener problemas al usar esta fuente incrustada."
+
+msgid "Font / Size:"
+msgstr "Fuente / Tamaño:"
+
+msgid "Font name \"{}\" is not known and no font file name provided. Please provide a file name for this font in the settings or use the default font."
+msgstr "El nombre de fuente \"{}\" no es conocido y no se especificó un archivo de fuente. Indicá un archivo de fuente en la configuración o usá la fuente predeterminada."
+
+msgid "Font size:"
+msgstr "Tamaño de fuente:"
+
+msgid "Fonts have different widths"
+msgstr "Las fuentes tienen anchos diferentes"
+
+msgid "Fonts have matching widths"
+msgstr "Las fuentes tienen anchos coincidentes"
+
+msgid "Formatted"
+msgstr "Con formato"
+
+msgid "Formatting"
+msgstr "Formato"
+
+msgid "Fountain import options"
+msgstr "Opciones de importación de Fountain"
+
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+msgid "Generate PDFs"
+msgstr "Generar PDFs"
+
+msgid "Generate character report."
+msgstr "Generar informe de personajes."
+
+msgid "Generate dialogue chart report."
+msgstr "Generar gráfico de diálogos."
+
+msgid "Generate location report."
+msgstr "Generar informe de locaciones."
+
+msgid "Generate scene report."
+msgstr "Generar informe de escenas."
+
+msgid "Generate script report."
+msgstr "Generar informe del guion."
+
+msgid "Generate watermarked PDFs"
+msgstr "Generar PDFs con marca de agua"
+
+msgid "Generate watermarked PDFs."
+msgstr "Generar PDFs con marca de agua."
+
+msgid "Generated {} files in directory {}."
+msgstr "Se generaron {} archivos en la carpeta {}."
+
+msgid "Global settings"
+msgstr "Configuración global"
+
+msgid "Global words:"
+msgstr "Palabras globales:"
+
+msgid "Goto page"
+msgstr "Ir a la página"
+
+msgid "Goto scene"
+msgstr "Ir a la escena"
+
+msgid "Goto to a given page."
+msgstr "Ir a una página específica."
+
+msgid "Goto to a given scene."
+msgstr "Ir a una escena específica."
+
+msgid "Guess"
+msgstr "Detectar"
+
+msgid "HTML files (*.html)|*.html|All files|*"
+msgstr "Archivos HTML (*.html)|*.html|Todos los archivos|*"
+
+msgid "Header line:"
+msgstr "Línea de encabezado:"
+
+msgid "Headers"
+msgstr "Encabezados"
+
+msgid "Height:"
+msgstr "Alto:"
+
+msgid "Help"
+msgstr "Ayuda"
+
+msgid "Ignore"
+msgstr "Ignorar"
+
+msgid "Import"
+msgstr "Importar"
+
+msgid "Import a script."
+msgstr "Importar un guion."
+
+msgid "Import a text script"
+msgstr "Importar un guion de texto"
+
+msgid "Import options:"
+msgstr "Opciones de importación:"
+
+msgid "Import section/synopsis as notes."
+msgstr "Importar secciones/sinopsis como notas."
+
+msgid "Import titles as action lines."
+msgstr "Importar títulos como líneas de acción."
+
+msgid "Import titles to title page."
+msgstr "Importar títulos en la portada."
+
+msgid "Importable"
+msgstr "Importables"
+
+msgid "Include Notes"
+msgstr "Incluir notas"
+
+msgid "Include page markers"
+msgstr "Incluir marcadores de página"
+
+msgid "Include scene numbers"
+msgstr "Incluir números de escena"
+
+msgid "Include,"
+msgstr "Incluir:"
+
+msgid "Indent:"
+msgstr "Sangría:"
+
+msgid "Information to include:"
+msgstr "Información a incluir:"
+
+msgid "Input:"
+msgstr "Entrada:"
+
+msgid "Insert"
+msgstr "Insertar"
+
+msgid "Insert a forced line break."
+msgstr "Insertar un salto de línea forzado."
+
+msgid "Insert non-breaking space"
+msgstr "Insertar espacio de no separación"
+
+msgid "Insert non-breaking space."
+msgstr "Insertar un espacio de no separación."
+
+msgid "Interior / exterior scenes"
+msgstr "Escenas interiores / exteriores"
+
+msgid "Invalid page number."
+msgstr "Número de página no válido."
+
+msgid "Invalid scene number."
+msgstr "Número de escena no válido."
+
+msgid "Italic"
+msgstr "Cursiva"
+
+msgid "Key capture"
+msgstr "Captura de tecla"
+
+msgid "Key(s)"
+msgstr "Tecla(s)"
+
+msgid "Keyboard"
+msgstr "Teclado"
+
+msgid "Keys:"
+msgstr "Teclas:"
+
+msgid "Last line doesn't end an element."
+msgstr "La última línea no cierra un elemento."
+
+msgid "Last quote does not have source"
+msgstr "La última cita no tiene autor/fuente"
+
+msgid "Layout"
+msgstr "Diseño de página"
+
+msgid ""
+"Leave all the fields empty to use the default PDF Courier\n"
+"fonts. This is highly recommended.\n"
+"\n"
+"Otherwise, fill in the the font filename to use\n"
+"the specified TrueType font. \n"
+"See the manual for the full details.\n"
+msgstr ""
+"Dejá todos los campos vacíos para usar las fuentes Courier\n"
+"predeterminadas de PDF. Esto es muy recomendable.\n"
+"\n"
+"De lo contrario, indicá el archivo de fuente TrueType\n"
+"que querés usar. Consultá el manual para más detalles.\n"
+
+msgid ""
+"Leave at least this many lines at the end of a page when\n"
+"breaking in the middle of an element:"
+msgstr ""
+"Dejar al menos esta cantidad de líneas al final de una página\n"
+"al dividir un elemento:"
+
+msgid "Left"
+msgstr "Izquierda"
+
+msgid "Line contains invalid characters (BUG)."
+msgstr "La línea contiene caracteres no válidos (ERROR INTERNO)."
+
+msgid "Line is too long (BUG)."
+msgstr "La línea es demasiado larga (ERROR INTERNO)."
+
+msgid "Line {} has invalid element type."
+msgstr "La línea {} tiene un tipo de elemento no válido."
+
+msgid ""
+"Line {} has invalid syntax for\n"
+"config line."
+msgstr ""
+"La línea {} tiene una sintaxis no válida\n"
+"para una línea de configuración."
+
+msgid "Line {} is too short."
+msgstr "La línea {} es demasiado corta."
+
+msgid "LineOp contains only {} points"
+msgstr "LineOp contiene solo {} puntos"
+
+msgid "Lines per page: {}"
+msgstr "Líneas por página: {}"
+
+msgid "Lines to scroll per mouse wheel event:"
+msgstr "Líneas a desplazar con la rueda del ratón:"
+
+msgid "Lines:"
+msgstr "Líneas:"
+
+msgid "Lines: {} (%{} action, %{} of script), Scenes: {}, Pages: {} ({})"
+msgstr "Líneas: {} ({}% acción, {}% del guion), Escenas: {}, Páginas: {} ({})"
+
+msgid "Load"
+msgstr "Cargar"
+
+msgid "Load global settings."
+msgstr "Cargar configuración global."
+
+msgid "Load script-specific settings."
+msgstr "Cargar configuración específica del guion."
+
+msgid "Location list"
+msgstr "Lista de locaciones"
+
+msgid "Location report"
+msgstr "Informe de locaciones"
+
+msgid "Locations"
+msgstr "Locaciones"
+
+msgid "Locations:"
+msgstr "Locaciones:"
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "Margins"
+msgstr "Márgenes"
+
+msgid "Match case"
+msgstr "Coincidir mayúsculas y minúsculas"
+
+msgid "Match whole word only"
+msgstr "Solo palabras completas"
+
+msgid "Max / avg. action element length in lines"
+msgstr "Longitud máx. / prom. de acción (en líneas)"
+
+msgid "Max / avg. scene length in lines"
+msgstr "Longitud máx. / prom. de escena (en líneas)"
+
+msgid "Message"
+msgstr "Mensaje"
+
+msgid "Misc"
+msgstr "Varios"
+
+msgid "More >>>"
+msgstr "Más >>>"
+
+msgid "Most similar words:"
+msgstr "Palabras más parecidas:"
+
+msgid "Move"
+msgstr "Mover"
+
+msgid "Move down."
+msgstr "Mover hacia abajo."
+
+msgid "Move left."
+msgstr "Mover a la izquierda."
+
+msgid "Move one page down."
+msgstr "Bajar una página."
+
+msgid "Move one page up."
+msgstr "Subir una página."
+
+msgid "Move one scene down."
+msgstr "Ir a la escena siguiente."
+
+msgid "Move one scene up."
+msgstr "Ir a la escena anterior."
+
+msgid "Move right."
+msgstr "Mover a la derecha."
+
+msgid "Move to start of next word."
+msgstr "Ir al inicio de la palabra siguiente."
+
+msgid "Move to start of previous word."
+msgstr "Ir al inicio de la palabra anterior."
+
+msgid "Move to the end of the line or finish auto-completion."
+msgstr "Ir al final de la línea o aceptar el autocompletado."
+
+msgid "Move to the end of the script."
+msgstr "Ir al final del guion."
+
+msgid "Move to the start of the line."
+msgstr "Ir al inicio de la línea."
+
+msgid "Move to the start of the script."
+msgstr "Ir al inicio del guion."
+
+msgid "Move up."
+msgstr "Mover hacia arriba."
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Name database"
+msgstr "Base de datos de nombres"
+
+msgid "Name:"
+msgstr "Nombre:"
+
+msgid "New"
+msgstr "Nuevo"
+
+msgid "New script"
+msgstr "Nuevo guion"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "No Postscript name found"
+msgstr "No se encontró el nombre PostScript"
+
+msgid "No characters speaking found."
+msgstr "No se encontraron personajes con diálogo."
+
+msgid "No errors found."
+msgstr "No se encontraron errores."
+
+msgid "No key defined"
+msgstr "Sin tecla definida"
+
+msgid "No lines defined for quote at line {}"
+msgstr "No hay líneas definidas para la cita en la línea {}"
+
+msgid "No matches"
+msgstr "Sin coincidencias"
+
+msgid "No more incorrect words found."
+msgstr "No se encontraron más errores ortográficos."
+
+msgid "No name type set before line: '{}'"
+msgstr "No se definió el tipo de nombre antes de la línea: '{}'"
+
+msgid "No pages."
+msgstr "Sin páginas."
+
+msgid "No scene selected in the upper list."
+msgstr "No hay ninguna escena seleccionada en la lista superior."
+
+msgid "No scenes selected in the lower list."
+msgstr "No hay escenas seleccionadas en la lista inferior."
+
+msgid "No similar words found."
+msgstr "No se encontraron palabras parecidas."
+
+msgid "No watermarks specified."
+msgstr "No se especificaron marcas de agua."
+
+msgid "Non-breaking space"
+msgstr "Espacio de no separación"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Normal + unadjusted   "
+msgstr "Normal + sin ajustar   "
+
+msgid "Normal space"
+msgstr "Espacio normal"
+
+msgid "Note"
+msgstr "Nota"
+
+msgid "Omit Note elements"
+msgstr "Omitir elementos Nota"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Open PDF on current page"
+msgstr "Abrir el PDF en la página actual"
+
+msgid "Open Script"
+msgstr "Abrir guion"
+
+msgid "Open Script.."
+msgstr "Abrir guion..."
+
+msgid "Open a script."
+msgstr "Abrir un guion."
+
+msgid "Open the 'Delete elements' dialog."
+msgstr "Abrir el diálogo 'Eliminar elementos'."
+
+msgid "Open the 'Find & Replace' dialog."
+msgstr "Abrir el diálogo 'Buscar y reemplazar'."
+
+msgid "Open the auto-completion dialog."
+msgstr "Abrir el diálogo de autocompletado."
+
+msgid "Open the character map."
+msgstr "Abrir el mapa de caracteres."
+
+msgid "Open the character name database."
+msgstr "Abrir la base de datos de nombres de personajes."
+
+msgid "Open the global spell checker dictionary dialog."
+msgstr "Abrir el diccionario global del corrector ortográfico."
+
+msgid "Open the headers dialog."
+msgstr "Abrir el diálogo de encabezados."
+
+msgid "Open the locations dialog."
+msgstr "Abrir el diálogo de locaciones."
+
+msgid "Open the manual."
+msgstr "Abrir el manual."
+
+msgid "Open the script-specific spell checker dictionary dialog."
+msgstr "Abrir el diccionario del corrector ortográfico de este guion."
+
+msgid "Open the titles dialog."
+msgstr "Abrir el diálogo de portada."
+
+msgid "Opposite case:"
+msgstr "Mayús./minús. opuestas:"
+
+msgid "Options:"
+msgstr "Opciones:"
+
+msgid "Other"
+msgstr "Otro"
+
+msgid "Output options"
+msgstr "Opciones de salida"
+
+msgid "PDF Viewer"
+msgstr "Visor de PDF"
+
+msgid "PDF generation aborted."
+msgstr "Generación de PDF cancelada."
+
+msgid "PDF viewer application"
+msgstr "Aplicación visor de PDF"
+
+msgid ""
+"PDF viewer application not found.\n"
+"\n"
+"You can change your PDF viewer\n"
+"settings at File/Settings/Change/Misc."
+msgstr ""
+"No se encontró el visor de PDF.\n"
+"\n"
+"Podés configurar tu visor de PDF en\n"
+"Archivo/Configuración/Cambiar/Varios."
+
+msgid "PDF.getfontNr: invalid flags {}"
+msgstr "PDF.getfontNr: indicadores no válidos {}"
+
+msgid "PDF/Fonts"
+msgstr "PDF/Fuentes"
+
+msgid "PDFArbitraryOp is only compatible with pml.PDFOp, got "
+msgstr "PDFArbitraryOp solo es compatible con pml.PDFOp, se recibió "
+
+msgid "PDFLineOp is only compatible with pml.LineOp, got "
+msgstr "PDFLineOp solo es compatible con pml.LineOp, se recibió "
+
+msgid "PDFQuarterCircleOp is only compatible with pml.QuarterCircleOp, got "
+msgstr "PDFQuarterCircleOp solo es compatible con pml.QuarterCircleOp, se recibió "
+
+msgid "PDFRectOp is only compatible with pml.RectOp, got "
+msgstr "PDFRectOp solo es compatible con pml.RectOp, se recibió "
+
+msgid "PDFTextOp is only compatible with pml.TextOp, got "
+msgstr "PDFTextOp solo es compatible con pml.TextOp, se recibió "
+
+msgid "PDFs generated"
+msgstr "PDFs generados"
+
+msgid "Page %d / %d"
+msgstr "Página %d / %d"
+
+msgid "Page border"
+msgstr "Borde de página"
+
+msgid "Page break lines to show"
+msgstr "Líneas de salto de página a mostrar"
+
+msgid "Page list"
+msgstr "Lista de páginas"
+
+msgid "Page shadow"
+msgstr "Sombra de página"
+
+msgid "Page-break (original, not adjusted) line"
+msgstr "Línea de salto de página (original, sin ajustar)"
+
+msgid "Page-break line"
+msgstr "Línea de salto de página"
+
+msgid "Page: %d / %d"
+msgstr "Página: %d / %d"
+
+msgid "Pages: {}, list: {}"
+msgstr "Páginas: {}, lista: {}"
+
+msgid "Paginate"
+msgstr "Paginar"
+
+msgid "Paginate current script."
+msgstr "Paginar el guion actual."
+
+msgid "Paper"
+msgstr "Papel"
+
+msgid "Parenthetical"
+msgstr "Acotación"
+
+msgid "Paste"
+msgstr "Pegar"
+
+msgid "Paste (system)"
+msgstr "Pegar (sistema)"
+
+msgid "Paste text from the internal clipboard."
+msgstr "Pegar texto desde el portapapeles interno."
+
+msgid "Paste text from the system's clipboard."
+msgstr "Pegar texto desde el portapapeles del sistema."
+
+msgid "Path:"
+msgstr "Ruta:"
+
+msgid "Please set directory."
+msgstr "Por favor, elegí una carpeta."
+
+msgid ""
+"Press the key combination you\n"
+"want to bind to the command\n"
+"'{}'."
+msgstr ""
+"Presioná la combinación de teclas\n"
+"que querés asignar al comando\n"
+"'{}'."
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Print (via PDF)"
+msgstr "Imprimir (vía PDF)"
+
+msgid "Print current script."
+msgstr "Imprimir el guion actual."
+
+msgid "Quit the program."
+msgstr "Salir del programa."
+
+msgid "Recenter screen on scrolling"
+msgstr "Centrar pantalla al desplazar"
+
+msgid "Redo"
+msgstr "Rehacer"
+
+msgid "Redo a change that was reverted through undo."
+msgstr "Rehacer un cambio deshecho."
+
+msgid "Remove unsupported formatting markup."
+msgstr "Quitar marcas de formato no compatibles."
+
+msgid "Replace with:"
+msgstr "Reemplazar por:"
+
+msgid "Replaced {} matches"
+msgstr "Se reemplazaron {} coincidencias"
+
+msgid "Report type"
+msgstr "Tipo de informe"
+
+msgid "Reports"
+msgstr "Informes"
+
+msgid "Restore default"
+msgstr "Restaurar valor predeterminado"
+
+msgid "Results"
+msgstr "Resultados"
+
+msgid "Results:"
+msgstr "Resultados:"
+
+msgid "Revert"
+msgstr "Revertir"
+
+msgid "Revert current script to the version on disk."
+msgstr "Revertir el guion actual a la versión guardada en disco."
+
+msgid "Right"
+msgstr "Derecha"
+
+msgid "Row spacing:"
+msgstr "Interlineado:"
+
+msgid "S&kip"
+msgstr "&Omitir"
+
+msgid "S&uggest replacement"
+msgstr "&Sugerir reemplazo"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save As"
+msgstr "Guardar como"
+
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+msgid "Save as"
+msgstr "Guardar como"
+
+msgid "Save as.."
+msgstr "Guardar como..."
+
+msgid "Save global settings to a new file."
+msgstr "Guardar la configuración global en un archivo nuevo."
+
+msgid "Save script-specific settings to a new file."
+msgstr "Guardar la configuración del guion en un archivo nuevo."
+
+msgid "Save the current script to a new file."
+msgstr "Guardar el guion actual en un archivo nuevo."
+
+msgid "Save the current script."
+msgstr "Guardar el guion actual."
+
+msgid "Save.."
+msgstr "Guardar..."
+
+msgid "Scene"
+msgstr "Escena"
+
+msgid "Scene / Action"
+msgstr "Escena / Acción"
+
+msgid "Scene CONTINUEDs:"
+msgstr "CONTINÚA de escenas:"
+
+msgid "Scene report"
+msgstr "Informe de escenas"
+
+msgid "Scenes:"
+msgstr "Escenas:"
+
+msgid "Screen fonts:"
+msgstr "Fuentes de pantalla:"
+
+msgid "Screenplay contained unknown element types. These have been converted to Action elements."
+msgstr "El guion contenía tipos de elementos desconocidos. Se convirtieron a elementos de Acción."
+
+msgid ""
+"Screenplay contained unknown information. This probably means that the file was created with a newer version of this program.\n"
+"\n"
+"  You'll lose that information if you save over the existing file."
+msgstr ""
+"El guion contenía información desconocida. Probablemente se creó con una versión más nueva de este programa.\n"
+"\n"
+"  Perderás esa información si sobrescribís el archivo existente."
+
+msgid "Screenplay contained unknown linebreak types."
+msgstr "El guion contenía tipos de salto de línea desconocidos."
+
+msgid "Script"
+msgstr "Guion"
+
+msgid "Script note"
+msgstr "Nota del guion"
+
+msgid "Script report"
+msgstr "Informe del guion"
+
+msgid "Script reports"
+msgstr "Informes del guion"
+
+msgid "Script seems to be empty."
+msgstr "El guion parece estar vacío."
+
+msgid "Script settings"
+msgstr "Configuración del guion"
+
+msgid "Script settings dialog"
+msgstr "Configuración del guion"
+
+msgid "Script-specific words:"
+msgstr "Palabras específicas del guion:"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid ""
+"Search finished at the {} of the script. Do\n"
+"you want to continue at the {} of the script?"
+msgstr ""
+"La búsqueda llegó al {} del guion.\n"
+"¿Querés continuar desde el {} del guion?"
+
+msgid "Search finished without results."
+msgstr "La búsqueda finalizó sin resultados."
+
+msgid "Search in:"
+msgstr "Buscar en:"
+
+msgid "Select all"
+msgstr "Seleccionar todo"
+
+msgid "Select scene"
+msgstr "Seleccionar escena"
+
+msgid "Select the current scene."
+msgstr "Seleccionar la escena actual."
+
+msgid "Select the entire script."
+msgstr "Seleccionar todo el guion."
+
+msgid "Selected:"
+msgstr "Seleccionado:"
+
+msgid "Selection"
+msgstr "Selección"
+
+msgid "Set"
+msgstr "Establecer"
+
+msgid "Set mark at current cursor position."
+msgstr "Colocar marca en la posición actual del cursor."
+
+msgid "Setting"
+msgstr "Configuración"
+
+msgid "Settings"
+msgstr "Configuración"
+
+msgid "Settings dialog"
+msgstr "Configuración"
+
+msgid "Sex"
+msgstr "Sexo"
+
+msgid "Shift+Tab switches to"
+msgstr "Mayús+Tab cambia a"
+
+msgid "Shot"
+msgstr "Plano"
+
+msgid "Show formatting"
+msgstr "Mostrar formato"
+
+msgid "Show line numbers (debug)"
+msgstr "Mostrar números de línea (depuración)"
+
+msgid "Show list of commands and their key bindings."
+msgstr "Mostrar la lista de comandos y sus atajos de teclado."
+
+msgid "Show margins (debug)"
+msgstr "Mostrar márgenes (depuración)"
+
+msgid ""
+"Show splash screen for X seconds:\n"
+" (0 = disable)"
+msgstr ""
+"Mostrar pantalla de inicio durante X segundos:\n"
+" (0 = desactivar)"
+
+msgid "Show table of contents on PDF open"
+msgstr "Mostrar índice de contenidos al abrir el PDF"
+
+msgid "Show the about dialog."
+msgstr "Mostrar el diálogo Acerca de."
+
+msgid "Show/Hide Toolbar"
+msgstr "Mostrar/Ocultar barra de herramientas"
+
+msgid "Side by side"
+msgstr "Lado a lado"
+
+msgid "Sorted by: First appearance"
+msgstr "Ordenado por: primera aparición"
+
+msgid "Sorted by: Last appearance"
+msgstr "Ordenado por: última aparición"
+
+msgid "Sorted by: Name"
+msgstr "Ordenado por: nombre"
+
+msgid "Sorted by: Number of lines spoken"
+msgstr "Ordenado por: cantidad de líneas habladas"
+
+msgid "Speakers"
+msgstr "Personajes que hablan"
+
+msgid "Speaking characters"
+msgstr "Personajes con diálogo"
+
+msgid "Speeches: %d, Lines: %d (%.2f%%), per speech: %.2f"
+msgstr "Intervenciones: %d, Líneas: %d (%.2f%%), por intervención: %.2f"
+
+msgid "Speeches: {}, Lines: {:.2f}, per speech: {:.2f}"
+msgstr "Intervenciones: {}, Líneas: {:.2f}, por intervención: {:.2f}"
+
+msgid "Speeches: {}, Lines: {} %{:.2f}, per speech: {:.2f}"
+msgstr "Intervenciones: {}, Líneas: {} ({:.2f}%), por intervención: {:.2f}"
+
+msgid "Speeches: {}, Lines: {} {:.2f}, per speech: {:.2f}"
+msgstr "Intervenciones: {}, Líneas: {} {:.2f}, por intervención: {:.2f}"
+
+msgid "Spell check the script."
+msgstr "Revisar la ortografía del guion."
+
+msgid "Spell checker"
+msgstr "Corrector ortográfico"
+
+msgid "Spell checker dictionary"
+msgstr "Diccionario del corrector ortográfico"
+
+msgid "Spell checker dictionary..."
+msgstr "Diccionario del corrector ortográfico..."
+
+msgid "Spell checker found no errors."
+msgstr "El corrector ortográfico no encontró errores."
+
+msgid "Splash"
+msgstr "Pantalla de inicio"
+
+msgid "Start-Script line not found."
+msgstr "No se encontró la línea Start-Script."
+
+msgid "Strings"
+msgstr "Textos"
+
+msgid "Strings:"
+msgstr "Textos:"
+
+msgid "Style"
+msgstr "Estilo"
+
+msgid "Style:"
+msgstr "Estilo:"
+
+msgid "Suggestions"
+msgstr "Sugerencias"
+
+msgid "Tab bar background"
+msgstr "Fondo de la barra de pestañas"
+
+msgid "Tab border"
+msgstr "Borde de pestaña"
+
+msgid "Tab creates"
+msgstr "Tab crea"
+
+msgid "Tab switches to"
+msgstr "Tab cambia a"
+
+msgid "Tab text"
+msgstr "Texto de pestaña"
+
+msgid "Tab, non-active"
+msgstr "Pestaña inactiva"
+
+msgid "Table {} missing/invalid"
+msgstr "Tabla {} ausente o no válida"
+
+msgid "Text background"
+msgstr "Fondo del texto"
+
+msgid "Text foreground"
+msgstr "Color del texto"
+
+msgid "Text foreground (headers)"
+msgstr "Color del texto (encabezados)"
+
+msgid "Text foreground for {}"
+msgstr "Color del texto para {}"
+
+msgid "Text:"
+msgstr "Texto:"
+
+msgid "The file contains no importable lines"
+msgstr "El archivo no contiene líneas importables"
+
+msgid ""
+"The fonts listed below are not fixed width and\n"
+"will cause the program not to function correctly.\n"
+"Please change the fonts at File/Settings/Change.\n"
+"\n"
+"\n"
+msgstr ""
+"Las fuentes indicadas abajo no son monoespaciadas\n"
+"y harán que el programa no funcione correctamente.\n"
+"Cambialas en Archivo/Configuración/Cambiar.\n"
+"\n"
+"\n"
+
+msgid "The key is already bound to this command."
+msgstr "La tecla ya está asignada a este comando."
+
+msgid ""
+"The script has been modified. Are you sure\n"
+"you want to discard the changes?"
+msgstr ""
+"El guion fue modificado. ¿Seguro que\n"
+"querés descartar los cambios?"
+
+msgid ""
+"The script seems to contain errors.\n"
+"Are you sure you want to {} it?"
+msgstr ""
+"El guion parece contener errores.\n"
+"¿Seguro que querés {}?"
+
+msgid "The scripts are identical."
+msgstr "Los guiones son idénticos."
+
+msgid "The selected font is not fixed width and can not be used."
+msgstr "La fuente seleccionada no es monoespaciada y no se puede usar."
+
+msgid "The settings below apply only to 'Draft' view mode."
+msgstr "Las opciones siguientes solo aplican al modo de vista 'Borrador'."
+
+msgid ""
+"This is the config dialog for global settings, which means things\n"
+"that affect the user interface of the program like interface colors,\n"
+"keyboard shortcuts, display fonts, and so on.\n"
+"\n"
+"The settings here are independent of any script being worked on,\n"
+"and unique to this computer.\n"
+"\n"
+"None of the settings here have any effect on the generated PDF\n"
+"output for a script. See Script/Settings for those."
+msgstr ""
+"Esta es la configuración global, que afecta la interfaz\n"
+"del programa: colores, atajos de teclado, fuentes de pantalla\n"
+"y opciones generales.\n"
+"\n"
+"Estos ajustes son independientes del guion actual y propios\n"
+"de este equipo.\n"
+"\n"
+"Ninguno de estos ajustes afecta el PDF generado.\n"
+"Para eso, usá Guion/Configuración."
+
+msgid ""
+"This is the config dialog for script format settings, which means\n"
+"things that affect the generated PDF output of a script. Things like\n"
+"paper size, indendation/line widths/font styles for the different\n"
+"element types, and so on.\n"
+"\n"
+"The settings here are saved within the screenplay itself.\n"
+"\n"
+"If you're looking for the user interface settings (colors, keyboard\n"
+"shortcuts, etc.), those are found in File/Settings."
+msgstr ""
+"Esta es la configuración de formato del guion, que afecta\n"
+"el PDF generado: tamaño de papel, sangrías, anchos de línea,\n"
+"estilos de fuente para cada elemento, etc.\n"
+"\n"
+"Estos ajustes se guardan dentro del propio guion.\n"
+"\n"
+"Si buscás opciones de interfaz (colores, atajos de teclado,\n"
+"etc.), las encontrás en Archivo/Configuración."
+
+msgid "Title pages"
+msgstr "Portada"
+
+msgid "Toggle"
+msgstr "Alternar"
+
+msgid "Toggle 'Show formatting' display."
+msgstr "Alternar la vista 'Mostrar formato'."
+
+msgid "Toggle fullscreen."
+msgstr "Alternar pantalla completa."
+
+msgid "Too many lines defined for quote at line {}"
+msgstr "Demasiadas líneas definidas para la cita en la línea {}"
+
+msgid "Tools"
+msgstr "Herramientas"
+
+msgid "Top"
+msgstr "Superior"
+
+msgid "Total lines in script: {}"
+msgstr "Total de líneas en el guion: {}"
+
+msgid "Transition"
+msgstr "Transición"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Type:"
+msgstr "Tipo:"
+
+msgid "Typing replaces selected text"
+msgstr "Al escribir se reemplaza el texto seleccionado"
+
+msgid "Unable to find script in this Celtx file."
+msgstr "No se encontró un guion dentro de este archivo Celtx."
+
+msgid "Unable to guess. Please set the path manually."
+msgstr "No se pudo detectar. Indicá la ruta manualmente."
+
+msgid "Underlined"
+msgstr "Subrayado"
+
+msgid "Undo"
+msgstr "Deshacer"
+
+msgid "Undo the last change."
+msgstr "Deshacer el último cambio."
+
+msgid "Unformatted"
+msgstr "Sin formato"
+
+msgid "Unknown line break style {} in generateRTF"
+msgstr "Estilo de salto de línea desconocido {} en generateRTF"
+
+msgid "Unknown linetype for line: '{}'"
+msgstr "Tipo de línea desconocido en la línea: '{}'"
+
+msgid "Unknown platform"
+msgstr "Plataforma desconocida"
+
+msgid "Up"
+msgstr "Arriba"
+
+msgid "Use per-element-type colors"
+msgstr "Usar colores por tipo de elemento"
+
+msgid "Use same configuration"
+msgstr "Usar la misma configuración"
+
+msgid "View"
+msgstr "Ver"
+
+msgid "View mode"
+msgstr "Modo de vista"
+
+msgid "Warning"
+msgstr "Advertencia"
+
+msgid "Watermark font size:"
+msgstr "Tamaño de fuente de la marca de agua:"
+
+msgid "Watermarked PDFs generator"
+msgstr "Generador de PDFs con marca de agua"
+
+msgid "Watermarks (one per line):"
+msgstr "Marcas de agua (una por línea):"
+
+msgid "When opening a script, start at last saved position"
+msgstr "Al abrir un guion, iniciar en la última posición guardada"
+
+msgid "Width:"
+msgstr "Ancho:"
+
+msgid "Word:"
+msgstr "Palabra:"
+
+msgid "Words: {}, per speech: %{:.2f}, characters per: %{:.2f}"
+msgstr "Palabras: {}, por intervención: {:.2f}%, caracteres por palabra: {:.2f}%"
+
+msgid "Words: {}, per speech: {:.2f}, characters per: {:.2f}"
+msgstr "Palabras: {}, por intervención: {:.2f}, caracteres por palabra: {:.2f}"
+
+msgid "Workspace"
+msgstr "Espacio de trabajo"
+
+msgid "X / Y Pos (mm):"
+msgstr "Posición X / Y (mm):"
+
+msgid "X offset (characters):"
+msgstr "Desplazamiento X (caracteres):"
+
+msgid "You can't bind input characters to commands."
+msgstr "No se pueden asignar caracteres de escritura a comandos."
+
+msgid "You can't compare a script to itself."
+msgstr "No podés comparar un guion consigo mismo."
+
+msgid ""
+"You have at least one key bound to more than one\n"
+"command. The program will not work correctly until\n"
+"you fix this."
+msgstr ""
+"Tenés al menos una tecla asignada a más de un\n"
+"comando. El programa no funcionará bien hasta\n"
+"que lo corrijas."
+
+msgid ""
+"You have unsaved changes. Do\n"
+"you want to save your changes?"
+msgstr ""
+"Tenés cambios sin guardar.\n"
+"¿Querés guardar los cambios?"
+
+msgid "You need at least two scripts open to compare them."
+msgstr "Necesitás al menos dos guiones abiertos para compararlos."
+
+msgid ""
+"You seem to be using a non-Unicode build of\n"
+" wxWidgets. This is not supported."
+msgstr ""
+"Parece que estás usando una compilación sin Unicode\n"
+"de wxWidgets. Esto no es compatible."
+
+msgid ""
+"You seem to have a version of Windows\n"
+"older than Windows 2000, which is the minimum\n"
+"requirement for this program."
+msgstr ""
+"Parece que tenés una versión de Windows\n"
+"anterior a Windows 2000, que es el requisito\n"
+"mínimo para este programa."
+
+msgid ""
+"You seem to have an invalid version\n"
+"({}) of wxWidgets installed. This\n"
+"program needs version 4.x."
+msgstr ""
+"Parece que tenés instalada una versión no válida\n"
+"({}) de wxWidgets. Este programa requiere\n"
+"la versión 4.x."
+
+msgid "bools2flags: chars and bools are not equal length"
+msgstr "bools2flags: chars y bools no tienen la misma longitud"
+
+msgid "characters"
+msgstr "caracteres"
+
+msgid "characters (10 characters = 1 inch)"
+msgstr "caracteres (10 caracteres = 1 pulgada)"
+
+msgid "draw not implemented"
+msgstr "draw no implementado"
+
+msgid "end"
+msgstr "final"
+
+msgid "files"
+msgstr "archivos"
+
+msgid "inch"
+msgstr "pulg."
+
+msgid "indent:"
+msgstr "sangría:"
+
+msgid "key '{}' not found from '{}'"
+msgstr "clave '{}' no encontrada en '{}'"
+
+msgid "not found"
+msgstr "no encontrado"
+
+msgid "not implemented"
+msgstr "no implementado"
+
+msgid "pixels"
+msgstr "píxeles"
+
+msgid "setting"
+msgstr "configuración"
+
+msgid "start"
+msgstr "inicio"
+
+msgid "text"
+msgstr "texto"
+
+msgid "to"
+msgstr "a"
+
+msgid "untitled"
+msgstr "sin título"
+
+msgid "{.5f} seconds per {}"
+msgstr "{.5f} segundos por {}"
+
+msgid "{} lines (indented {} characters)"
+msgstr "{} líneas (sangría de {} caracteres)"
+
+msgid "{} names found."
+msgstr "{} nombres encontrados."
+
+msgid "{}{} took {.5f} seconds"
+msgstr "{}{} tardó {.5f} segundos"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Version %s"
+msgstr "Versión %s"
+
+msgid "UNTITLED SCRIPT"
+msgstr "GUION SIN TÍTULO"
+
+msgid "by"
+msgstr "por"
+
+msgid "Your Name Here"
+msgstr "Tu Nombre Aquí"
+

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+FLATPAK_BIN="$(command -v flatpak 2>/dev/null || echo /usr/bin/flatpak)"
+
+exec "${FLATPAK_BIN}" run \
+  --command=python3 \
+  --env=PYTHONPATH="${SCRIPT_DIR}" \
+  org.trelby.Trelby \
+  "${SCRIPT_DIR}/run_trelby_es.py" "$@"
