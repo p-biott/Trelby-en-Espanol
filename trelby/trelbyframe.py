@@ -19,6 +19,7 @@ import trelby.namesdlg as namesdlg
 import trelby.spellcheck as spellcheck
 import trelby.spellcheckcfgdlg as spellcheckcfgdlg
 import trelby.splash as splash
+import trelby.startdlg as startdlg
 import trelby.translations as translations
 import trelby.util as util
 from trelby.ids import *
@@ -99,6 +100,12 @@ class MyFrame(wx.Frame):
 
         addTB(ID_EDIT_FIND, "find.svg", tbLabels[ID_EDIT_FIND])
         addTB(ID_TOOLBAR_VIEWS, "view.svg", tbLabels[ID_TOOLBAR_VIEWS])
+        addTB(ID_VIEW_SCENE_BOARD, "board.svg", tbLabels[ID_VIEW_SCENE_BOARD])
+        addTB(
+            ID_VIEW_CHARACTER_BOARD,
+            "characters.svg",
+            tbLabels[ID_VIEW_CHARACTER_BOARD],
+        )
         addTB(ID_TOOLBAR_REPORTS, "report.svg", tbLabels[ID_TOOLBAR_REPORTS])
         addTB(ID_TOOLBAR_TOOLS, "tools.svg", tbLabels[ID_TOOLBAR_TOOLS])
         addTB(ID_TOOLBAR_SETTINGS, "settings.svg", tbLabels[ID_TOOLBAR_SETTINGS])
@@ -146,6 +153,7 @@ class MyFrame(wx.Frame):
         self.Bind(wx.EVT_MENU, self.OnSave, id=ID_FILE_SAVE)
         self.Bind(wx.EVT_MENU, self.OnSaveScriptAs, id=ID_FILE_SAVE_AS)
         self.Bind(wx.EVT_MENU, self.OnImportScript, id=ID_FILE_IMPORT)
+        self.Bind(wx.EVT_MENU, self.OnImportPDF, id=ID_FILE_IMPORT_PDF)
         self.Bind(wx.EVT_MENU, self.OnExportScript, id=ID_FILE_EXPORT)
         self.Bind(wx.EVT_MENU, self.OnCloseScript, id=ID_FILE_CLOSE)
         self.Bind(wx.EVT_MENU, self.OnRevertScript, id=ID_FILE_REVERT)
@@ -180,6 +188,11 @@ class MyFrame(wx.Frame):
         self.Bind(wx.EVT_MENU, self.ShowHideToolbar, id=ID_SHOW_HIDE_TOOLBAR)
         self.Bind(wx.EVT_MENU, self.OnViewModeChange, id=ID_VIEW_STYLE_LAYOUT)
         self.Bind(wx.EVT_MENU, self.OnViewModeChange, id=ID_VIEW_STYLE_SIDE_BY_SIDE)
+        self.Bind(wx.EVT_MENU, self.OnToggleSceneBoard, id=ID_VIEW_SCENE_BOARD)
+        self.Bind(wx.EVT_MENU, self.OnToggleCharacterBoard, id=ID_VIEW_CHARACTER_BOARD)
+        self.Bind(wx.EVT_MENU, self.OnToggleReportsBoard, id=ID_VIEW_REPORTS_BOARD)
+        self.Bind(wx.EVT_MENU, self.OnToggleReportsBoard, id=ID_REPORTS_PANEL)
+        self.Bind(wx.EVT_MENU, self.OnToggleReportsBoard, id=ID_TOOLBAR_REPORTS)
         self.Bind(wx.EVT_MENU, self.OnShowFormatting, id=ID_VIEW_SHOW_FORMATTING)
         self.Bind(wx.EVT_MENU, self.ToggleFullscreen, id=ID_VIEW_FULL_SCREEN)
         self.Bind(wx.EVT_MENU, self.OnFindNextError, id=ID_SCRIPT_FIND_ERROR)
@@ -237,7 +250,6 @@ class MyFrame(wx.Frame):
 
         addTBMenu(ID_TOOLBAR_SETTINGS)
         addTBMenu(ID_TOOLBAR_SCRIPTSETTINGS)
-        addTBMenu(ID_TOOLBAR_REPORTS)
         addTBMenu(ID_TOOLBAR_VIEWS)
         addTBMenu(ID_TOOLBAR_TOOLS)
 
@@ -261,6 +273,8 @@ class MyFrame(wx.Frame):
             ID_EDIT_REDO: _("Redo"),
             ID_EDIT_FIND: _("Find / Replace"),
             ID_TOOLBAR_VIEWS: _("View mode"),
+            ID_VIEW_SCENE_BOARD: _("Scene board"),
+            ID_VIEW_CHARACTER_BOARD: _("Characters"),
             ID_TOOLBAR_REPORTS: _("Script reports"),
             ID_TOOLBAR_TOOLS: _("Tools"),
             ID_TOOLBAR_SETTINGS: _("Global settings"),
@@ -309,6 +323,7 @@ class MyFrame(wx.Frame):
         fileMenu.Append(ID_FILE_REVERT, "(&R) " + _("Revert"))
         fileMenu.AppendSeparator()
         fileMenu.Append(ID_FILE_IMPORT, "(&I) " + _("Import") + "...")
+        fileMenu.Append(ID_FILE_IMPORT_PDF, _("Import from PDF") + "...")
         fileMenu.Append(ID_FILE_EXPORT, "(&E) " + _("Export") + "...")
         fileMenu.AppendSeparator()
         fileMenu.Append(ID_FILE_PRINT, "(&P) " + _("Print (via PDF)") + "\tCTRL-P")
@@ -390,6 +405,29 @@ class MyFrame(wx.Frame):
             ID_VIEW_SHOW_FORMATTING, "(&S) " + _("Show formatting")
         )
         viewMenu.Check(ID_VIEW_SHOW_FORMATTING, self.showFormatting)
+        viewMenu.AppendSeparator()
+        viewMenu.AppendCheckItem(
+            ID_VIEW_SCENE_BOARD, _("Scene board") + "\tF9"
+        )
+        viewMenu.AppendCheckItem(
+            ID_VIEW_CHARACTER_BOARD, _("Characters") + "\tF10"
+        )
+        viewMenu.AppendCheckItem(
+            ID_VIEW_REPORTS_BOARD, _("Script reports") + "\tF8"
+        )
+        curPanel = getattr(self, "panel", None)
+        viewMenu.Check(
+            ID_VIEW_SCENE_BOARD,
+            bool(curPanel and curPanel.isBoardVisible()),
+        )
+        viewMenu.Check(
+            ID_VIEW_CHARACTER_BOARD,
+            bool(curPanel and curPanel.isCharacterBoardVisible()),
+        )
+        viewMenu.Check(
+            ID_VIEW_REPORTS_BOARD,
+            bool(curPanel and curPanel.isReportsBoardVisible()),
+        )
         viewMenu.Append(ID_VIEW_FULL_SCREEN, "(&F) " + _("Fullscreen") + "\tF11")
 
         scriptMenu = wx.Menu()
@@ -415,6 +453,8 @@ class MyFrame(wx.Frame):
         scriptSettingsMenu = tmp
 
         reportsMenu = wx.Menu()
+        reportsMenu.Append(ID_REPORTS_PANEL, _("Reports panel"))
+        reportsMenu.AppendSeparator()
         reportsMenu.Append(ID_REPORTS_SCRIPT_REP, "(&r) " + _("Script report"))
         reportsMenu.Append(
             ID_REPORTS_LOCATION_REP, "(&L) " + _("Location report") + "..."
@@ -422,9 +462,6 @@ class MyFrame(wx.Frame):
         reportsMenu.Append(ID_REPORTS_SCENE_REP, "(&S) " + _("Scene report") + "...")
         reportsMenu.Append(
             ID_REPORTS_CHARACTER_REP, "(&C) " + _("Character report") + "..."
-        )
-        reportsMenu.Append(
-            ID_REPORTS_DIALOGUE_CHART, "(&D) " + _("Dialogue chart") + "..."
         )
 
         toolsMenu = wx.Menu()
@@ -461,7 +498,7 @@ class MyFrame(wx.Frame):
             ID_TOOLBAR_TOOLS: toolsMenu,
         }
 
-        gd.mru.useMenu(fileMenu, 14)
+        gd.mru.useMenu(fileMenu, 15)
         self.SetMenuBar(self.menuBar)
 
         if oldMenuBar is not None:
@@ -493,6 +530,9 @@ class MyFrame(wx.Frame):
             if not c.fileName:
                 c.setDisplayName(_("untitled"))
                 c.setTabText()
+
+        for i in range(self.tabCtrl.getPageCount()):
+            self.tabCtrl.getPage(i).refreshBoardLanguage()
 
         self.setTitle(self.panel.ctrl.fileNameDisplay)
         self.panel.ctrl.updateCommon()
@@ -606,9 +646,28 @@ class MyFrame(wx.Frame):
         if not self.tabCtrl.getPage(self.findPage(self.panel)).ctrl.isUntouched():
             self.panel = self.createNewPanel()
 
+        self.panel.showEditor()
         self.panel.ctrl.loadFile(filename)
         self.panel.ctrl.updateScreen()
         self.gd.mru.add(filename)
+
+    def showStartDialog(self):
+        dlg = startdlg.StartDlg(self, self.gd)
+        res = dlg.ShowModal()
+        action = dlg.action
+        recentPath = dlg.selectedRecentPath
+        dlg.Destroy()
+
+        if res != wx.ID_OK or action == startdlg.ACTION_NEW:
+            self.panel.ctrl.SetFocus()
+            return
+
+        if action == startdlg.ACTION_OPEN:
+            self.OnOpen()
+        elif action == startdlg.ACTION_IMPORT_PDF:
+            self.OnImportPDF()
+        elif action == startdlg.ACTION_OPEN_RECENT and recentPath:
+            self.openScript(recentPath)
 
     def checkFonts(self):
         names = ["Normal", "Bold", "Italic", "Bold-Italic"]
@@ -628,9 +687,9 @@ class MyFrame(wx.Frame):
                 self,
             )
 
-    # If we get focus, pass it on to ctrl.
+    # If we get focus, pass it on to active view.
     def OnFocus(self, event):
-        self.panel.ctrl.SetFocus()
+        self.panel.focusActiveView()
 
     def OnMenuHighlight(self, event):
         # default implementation modifies status bar, so we need to
@@ -639,9 +698,32 @@ class MyFrame(wx.Frame):
 
     def OnPageChange(self, page):
         self.panel = self.tabCtrl.getPage(page)
-        self.panel.ctrl.SetFocus()
+        self._syncBoardMenuState()
+        self.panel.refreshBoardIfVisible()
+        self.panel.focusActiveView()
         self.panel.ctrl.updateCommon()
         self.setTitle(self.panel.ctrl.fileNameDisplay)
+
+    def _syncBoardMenuState(self):
+        if hasattr(self, "menuBar") and self.menuBar is not None:
+            sceneItem = self.menuBar.FindItemById(ID_VIEW_SCENE_BOARD)
+            if sceneItem is not None:
+                sceneItem.Check(self.panel.isBoardVisible())
+            charItem = self.menuBar.FindItemById(ID_VIEW_CHARACTER_BOARD)
+            if charItem is not None:
+                charItem.Check(self.panel.isCharacterBoardVisible())
+            repItem = self.menuBar.FindItemById(ID_VIEW_REPORTS_BOARD)
+            if repItem is not None and repItem.IsCheckable():
+                repItem.Check(self.panel.isReportsBoardVisible())
+
+    def OnToggleSceneBoard(self, event=None):
+        self.panel.toggleBoard()
+
+    def OnToggleCharacterBoard(self, event=None):
+        self.panel.toggleCharacterBoard()
+
+    def OnToggleReportsBoard(self, event=None):
+        self.panel.toggleReportsBoard()
 
     def selectScript(self, toNext):
         current = self.tabCtrl.getSelectedPageIndex()
@@ -701,6 +783,29 @@ class MyFrame(wx.Frame):
     def OnSaveScriptAs(self, event=None):
         self.panel.ctrl.OnSaveScriptAs()
 
+    def _importFilePath(self, path):
+        if not self.tabCtrl.getPage(self.findPage(self.panel)).ctrl.isUntouched():
+            self.panel = self.createNewPanel()
+
+        self.panel.showEditor()
+        if self.panel.ctrl.importFile(path):
+            self.panel.ctrl.updateScreen()
+
+    def OnImportPDF(self, event=None):
+        dlg = wx.FileDialog(
+            self,
+            _("Import from PDF"),
+            misc.scriptDir,
+            wildcard="PDF " + _("files") + " (*.pdf)|*.pdf|" + _("All files") + "|*",
+            style=wx.FD_OPEN,
+        )
+
+        if dlg.ShowModal() == wx.ID_OK:
+            misc.scriptDir = dlg.GetDirectory()
+            self._importFilePath(dlg.GetPath())
+
+        dlg.Destroy()
+
     def OnImportScript(self, event=None):
         dlg = wx.FileDialog(
             self,
@@ -709,8 +814,11 @@ class MyFrame(wx.Frame):
             wildcard=_("Importable")
             + " "
             + _("files")
-            + "(*.txt;*.fdx;*.celtx;*.astx;*.fountain;*.fadein)|"
-            + "*.fdx;*.txt;*.celtx;*.astx;*.fountain;*.fadein|"
+            + "(*.pdf;*.txt;*.fdx;*.celtx;*.astx;*.fountain;*.fadein)|"
+            + "*.pdf;*.fdx;*.txt;*.celtx;*.astx;*.fountain;*.fadein|"
+            + "PDF "
+            + _("files")
+            + " (*.pdf)|*.pdf|"
             + _("Formatted")
             + " "
             + _("text")
@@ -737,12 +845,7 @@ class MyFrame(wx.Frame):
 
         if dlg.ShowModal() == wx.ID_OK:
             misc.scriptDir = dlg.GetDirectory()
-
-            if not self.tabCtrl.getPage(self.findPage(self.panel)).ctrl.isUntouched():
-                self.panel = self.createNewPanel()
-
-            self.panel.ctrl.importFile(dlg.GetPath())
-            self.panel.ctrl.updateScreen()
+            self._importFilePath(dlg.GetPath())
 
         dlg.Destroy()
 
@@ -756,6 +859,7 @@ class MyFrame(wx.Frame):
         if self.tabCtrl.getPageCount() > 1:
             self.tabCtrl.deletePage(self.tabCtrl.getSelectedPageIndex())
         else:
+            self.panel.showEditor()
             self.panel.ctrl.createEmptySp()
             self.panel.ctrl.updateScreen()
 
@@ -818,9 +922,11 @@ class MyFrame(wx.Frame):
 
     def OnUndo(self, event=None):
         self.panel.ctrl.OnUndo()
+        self.panel.refreshBoardIfVisible()
 
     def OnRedo(self, event=None):
         self.panel.ctrl.OnRedo()
+        self.panel.refreshBoardIfVisible()
 
     def OnCut(self, event=None):
         self.panel.ctrl.OnCut()
@@ -909,6 +1015,7 @@ class MyFrame(wx.Frame):
         for c in self.getCtrls():
             c.refreshCache()
 
+        self.panel.showEditor()
         c = self.panel.ctrl
         c.makeLineVisible(c.sp.line)
         c.updateScreen()
@@ -1001,19 +1108,19 @@ class MyFrame(wx.Frame):
         dlg.Destroy()
 
     def OnReportCharacter(self, event=None):
-        self.panel.ctrl.OnReportCharacter()
+        self.panel.showReportsBoard("characters")
 
     def OnReportDialogueChart(self, event=None):
-        self.panel.ctrl.OnReportDialogueChart()
+        self.panel.showReportsBoard("dialogue")
 
     def OnReportLocation(self, event=None):
-        self.panel.ctrl.OnReportLocation()
+        self.panel.showReportsBoard("locations")
 
     def OnReportScene(self, event=None):
-        self.panel.ctrl.OnReportScene()
+        self.panel.showReportsBoard("scenes")
 
     def OnReportScript(self, event=None):
-        self.panel.ctrl.OnReportScript()
+        self.panel.showReportsBoard("overview")
 
     def OnSpellCheckerDlg(self, event=None):
         self.panel.ctrl.OnSpellCheckerDlg()

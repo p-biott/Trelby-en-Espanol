@@ -34,6 +34,7 @@ from typing import Tuple
 from lxml import etree
 
 import trelby.autocompletion as autocompletion
+import trelby.charactercards as charactercards
 import trelby.config as config
 import trelby.error as error
 import trelby.headers as headers
@@ -41,6 +42,7 @@ import trelby.locations as locations
 import trelby.mypager as mypager
 import trelby.pdf as pdf
 import trelby.pml as pml
+import trelby.scenecards as scenecards
 import trelby.spellcheck as spellcheck
 import trelby.titles as titles
 import trelby.undo as undo
@@ -56,6 +58,8 @@ class Screenplay:
         self.locations = locations.Locations()
         self.titles = titles.Titles()
         self.scDict = spellcheck.Dict()
+        self.sceneCards = scenecards.SceneCards()
+        self.characterCards = charactercards.CharacterCards()
 
         self.lines = [Line(LB_LAST, SCENE)]
 
@@ -115,7 +119,12 @@ class Screenplay:
         # script, and it's annoying getting warnings about unsaved changes
         # on those, so don't do that
 
-        return (len(self.lines) > 1) or bool(self.lines[0].text)
+        return (
+            (len(self.lines) > 1)
+            or bool(self.lines[0].text)
+            or bool(self.sceneCards.cards)
+            or bool(self.characterCards.cards)
+        )
 
     def markChanged(self, state=True):
         self.hasChanged = state
@@ -158,6 +167,8 @@ class Screenplay:
         sp.locations = copy.deepcopy(self.locations)
         sp.titles = copy.deepcopy(self.titles)
         sp.scDict = copy.deepcopy(self.scDict)
+        sp.sceneCards = self.sceneCards.copy()
+        sp.characterCards = self.characterCards.copy()
 
         sp.lines = [Line(ln.lb, ln.lt, ln.text) for ln in self.lines]
 
@@ -206,6 +217,13 @@ class Screenplay:
             output += "#Header-String %s\n" % str(h)
 
         output += "#Header-Empty-Lines %d\n" % self.headers.emptyLinesAfter
+
+        sceneHeadings = [sc[2] for sc in self.getScenesInfo()]
+        for cardLine in self.sceneCards.saveLines(sceneHeadings):
+            output += "#Scene-Card %s\n" % cardLine
+
+        for charLine in self.characterCards.saveLines():
+            output += "#Character-Card %s\n" % charLine
 
         output += "#Start-Script \n"
 
@@ -317,6 +335,12 @@ class Screenplay:
                 elif key == "Header-Empty-Lines":
                     sp.headers.emptyLinesAfter = util.str2int(val, 1, 0, 5)
 
+                elif key == "Scene-Card":
+                    sp.sceneCards.loadLine(val)
+
+                elif key == "Character-Card":
+                    sp.characterCards.loadLine(val)
+
                 elif key == "Start-Script":
                     startSeen = True
 
@@ -374,6 +398,7 @@ class Screenplay:
         sp.paginate()
         sp.titles.sort()
         sp.locations.refresh(sp.getSceneNames())
+        sp.sceneCards.sync([sc[2] for sc in sp.getScenesInfo()])
 
         msgs = []
 
@@ -1928,6 +1953,104 @@ Generated with <a href="http://www.trelby.org">Trelby</a>.</p>
             pages.append(str(p))
 
         return pages
+
+    def getCharactersInfo(self):
+        ls = self.lines
+        ch = CHARACTER
+        firstLine = {}
+        counts = {}
+        order = []
+
+        for i, ln in enumerate(ls):
+            if (ln.lt == ch) and (ln.lb == LB_LAST):
+                name = charactercards.normalize_character_name(ln.text)
+                if not name:
+                    continue
+                if name not in firstLine:
+                    firstLine[name] = i
+                    counts[name] = 1
+                    order.append(name)
+                else:
+                    counts[name] += 1
+
+        return [(name, firstLine[name], counts[name]) for name in order]
+
+    def getScenesInfo(self):
+        ls = self.lines
+        sc = SCENE
+        ret = []
+        n = len(ls)
+        i = 0
+
+        while i < n:
+            if (ls[i].lt == sc) and self.isFirstLineOfElem(i):
+                start = i
+                parts = [ls[i].text]
+                while (ls[i].lb != LB_LAST) and (i + 1 < n):
+                    i += 1
+                    parts.append(ls[i].text)
+                heading = " ".join(p.strip() for p in parts if p.strip())
+                idx = len(ret)
+                ret.append((idx, "%02d" % (idx + 1), heading, start))
+            i += 1
+
+        return ret
+
+    def moveScene(self, fromIdx: int, toIdx: int, saveUndo: bool = True) -> bool:
+        scenes = self.getScenesInfo()
+        count = len(scenes)
+        if (
+            fromIdx == toIdx
+            or fromIdx < 0
+            or toIdx < 0
+            or fromIdx >= count
+            or toIdx >= count
+        ):
+            return False
+
+        if saveUndo:
+            u = undo.FullCopy(self)
+
+        starts = [sc[3] for sc in scenes]
+        prefix = self.lines[: starts[0]]
+        blocks = []
+        for i in range(count):
+            start = starts[i]
+            end = starts[i + 1] if (i + 1 < count) else len(self.lines)
+            blocks.append(self.lines[start:end])
+
+        moved_block = blocks.pop(fromIdx)
+        blocks.insert(toIdx, moved_block)
+
+        new_lines = list(prefix)
+        for blk in blocks:
+            new_lines.extend(blk)
+
+        if new_lines:
+            new_lines[-1].lb = LB_LAST
+
+        self.lines = new_lines
+
+        new_scenes = self.getScenesInfo()
+        new_headings = [sc[2] for sc in new_scenes]
+        self.sceneCards.move(fromIdx, toIdx, new_headings)
+
+        if 0 <= toIdx < len(new_scenes):
+            self.line = new_scenes[toIdx][3]
+        else:
+            self.line = 0
+        self.column = 0
+
+        self.validatePos()
+        self.clearMark()
+        self.paginate()
+        self.markChanged(True)
+
+        if saveUndo:
+            u.setAfter(self)
+            self.addUndo(u)
+
+        return True
 
     # return a list of all scene locations in a [(sceneNumber, startLine),
     # ...] format. if script does not start with a scene line, that scene

@@ -145,7 +145,9 @@ class MyApp(wx.App):
 
         mainFrame.checkFonts()
 
-        if cfgGl.splashTime > 0:
+        if cfgGl.showStartDialog and not opts.filenames:
+            wx.CallAfter(mainFrame.showStartDialog)
+        elif cfgGl.splashTime > 0:
             win = splash.SplashWindow(mainFrame, cfgGl.splashTime * 1000)
             win.Show()
             win.Raise()

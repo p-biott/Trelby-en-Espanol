@@ -170,11 +170,24 @@ class FullCopy(Base):
 
         self.elemStartLine = 0
         self.linesBefore = lines2storage(sp.lines)
+        self.cardsBefore = sp.sceneCards.copy()
+        self.cardsAfter = None
 
     # called after editing action is over to snapshot the "after" state
     def setAfter(self, sp):
         self.linesAfter = lines2storage(sp.lines)
+        self.cardsAfter = sp.sceneCards.copy()
         self.setEndPos(sp)
+
+    def undo(self, sp):
+        Base.undo(self, sp)
+        if self.cardsBefore is not None:
+            sp.sceneCards = self.cardsBefore.copy()
+
+    def redo(self, sp):
+        Base.redo(self, sp)
+        if self.cardsAfter is not None:
+            sp.sceneCards = self.cardsAfter.copy()
 
 
 # stores a single modified paragraph

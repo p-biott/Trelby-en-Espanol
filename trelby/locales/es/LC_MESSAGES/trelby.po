@@ -1841,3 +1841,309 @@ msgstr "por"
 msgid "Your Name Here"
 msgstr "Tu Nombre Aquí"
 
+
+msgid "Error importing PDF:\n\n{}"
+msgstr "Error al importar PDF:\n\n{}"
+
+msgid "Error opening PDF file:\n\n{}"
+msgstr "Error al abrir el archivo PDF:\n\n{}"
+
+msgid "Could not extract text from the PDF.\nThe file may be scanned (image-only) or protected."
+msgstr "No se pudo extraer texto del PDF.\nEl archivo puede estar escaneado (solo imágenes) o protegido."
+
+msgid "Start"
+msgstr "Inicio"
+
+msgid "Choose how you want to begin:"
+msgstr "Elegí cómo querés empezar:"
+
+msgid "New project"
+msgstr "Proyecto nuevo"
+
+msgid "Start a blank screenplay from scratch"
+msgstr "Crear un guion en blanco desde cero"
+
+msgid "Open project"
+msgstr "Abrir proyecto"
+
+msgid "Open an existing Trelby project (.trelby)"
+msgstr "Abrir un proyecto de Trelby existente (.trelby)"
+
+msgid "Import from PDF"
+msgstr "Importar desde PDF"
+
+msgid "Convert a PDF screenplay into editable format"
+msgstr "Convertir un guion en PDF a formato editable"
+
+msgid "Recent projects:"
+msgstr "Proyectos recientes:"
+
+msgid "Open selected"
+msgstr "Abrir seleccionado"
+
+msgid "Show this window on startup"
+msgstr "Mostrar esta ventana al iniciar"
+
+msgid "Show start window on startup"
+msgstr "Mostrar ventana de inicio al arrancar"
+
+msgid "Yellow"
+msgstr "Amarillo"
+
+msgid "Light blue"
+msgstr "Celeste"
+
+msgid "Green"
+msgstr "Verde"
+
+msgid "Pink"
+msgstr "Rosa"
+
+msgid "Orange"
+msgstr "Naranja"
+
+msgid "Purple"
+msgstr "Violeta"
+
+msgid "White"
+msgstr "Blanco"
+
+msgid "(Untitled scene)"
+msgstr "(Escena sin título)"
+
+msgid "Double-click to jump to scene"
+msgstr "Doble clic para ir a la escena"
+
+msgid "Go to scene"
+msgstr "Ir a la escena"
+
+msgid "Write a scene summary (max 350 chars)..."
+msgstr "Escribí un resumen de la escena (máx. 350 caracteres)..."
+
+msgid "Scene board"
+msgstr "Tablero de escenas"
+
+msgid "Color:"
+msgstr "Color:"
+
+msgid "+ New scene"
+msgstr "+ Nueva escena"
+
+msgid "Back to script"
+msgstr "Volver al guion"
+
+msgid "All colors"
+msgstr "Todos los colores"
+
+msgid "Enter scene heading (e.g. EXT. STREET - DAY):"
+msgstr "Ingresá el encabezado de escena (ej. EXT. CALLE - DÍA):"
+
+msgid "New scene"
+msgstr "Nueva escena"
+
+msgid "{} of {} Post-its"
+msgstr "{} de {} tarjetas"
+
+msgid "{} Post-its"
+msgstr "{} tarjetas"
+
+msgid "No Post-its match the selected color."
+msgstr "Ninguna tarjeta coincide con el color seleccionado."
+
+msgid "There are no scenes in this script yet.\nAdd a scene heading to see its Post-it here."
+msgstr "Todavía no hay escenas en este guion.\nAgregá un encabezado de escena para ver su tarjeta acá."
+
+msgid "Characters"
+msgstr "Personajes"
+
+msgid "Double-click to jump to first appearance"
+msgstr "Doble clic para ir a su primera aparición"
+
+msgid "Go to first appearance"
+msgstr "Ir a su primera aparición"
+
+msgid "Delete Post-it"
+msgstr "Eliminar tarjeta"
+
+msgid "Write about this character: backstory, traits, arc, notes..."
+msgstr "Escribí sobre este personaje: historia, personalidad, arco, notas..."
+
+msgid "1 dialogue"
+msgstr "1 diálogo"
+
+msgid "{} dialogues"
+msgstr "{} diálogos"
+
+msgid "+ New character"
+msgstr "+ Nuevo personaje"
+
+msgid "Enter character name:"
+msgstr "Ingresá el nombre del personaje:"
+
+msgid "New character"
+msgstr "Nuevo personaje"
+
+msgid "Delete Post-it for {}?"
+msgstr "¿Eliminar la tarjeta de {}?"
+
+msgid "There are no characters in this script yet.\nAdd characters in your script or create a Post-it above."
+msgstr "Todavía no hay personajes en este guion.\nAgregá personajes en el guion o creá una tarjeta arriba."
+
+msgid "Drag to reorder scene"
+msgstr "Arrastrá para reordenar la escena"
+
+msgid "No dialogue data yet."
+msgstr "Todavía no hay diálogos registrados."
+
+msgid "Action / Dialogue"
+msgstr "Acción / Diálogo"
+
+msgid "Low dialogue"
+msgstr "Poco diálogo"
+
+msgid "High dialogue"
+msgstr "Mucho diálogo"
+
+msgid "Export report PDF"
+msgstr "Exportar informe a PDF"
+
+msgid "Select department / report to export:"
+msgstr "Elegí el área / informe para exportar:"
+
+msgid "Overview (Direction)"
+msgstr "Resumen general (Dirección)"
+
+msgid "Scene breakdown (Production)"
+msgstr "Desglose de escenas (Producción)"
+
+msgid "Location breakdown (Art / Locations)"
+msgstr "Desglose de locaciones (Arte / Locaciones)"
+
+msgid "Character breakdown (Cast)"
+msgstr "Desglose de personajes (Reparto / Casting)"
+
+msgid "Dialogue chart (Writing / Direction)"
+msgstr "Gráfico de diálogos (Guion / Dirección)"
+
+msgid "Preview PDF"
+msgstr "Ver PDF"
+
+msgid "Save PDF..."
+msgstr "Guardar PDF..."
+
+msgid "Export PDF..."
+msgstr "Exportar PDF..."
+
+msgid "Export CSV..."
+msgstr "Exportar CSV..."
+
+msgid "Export TXT..."
+msgstr "Exportar TXT..."
+
+msgid "Overview"
+msgstr "Resumen"
+
+msgid "Scenes"
+msgstr "Escenas"
+
+msgid "Sort by:"
+msgstr "Ordenar por:"
+
+msgid "Number of lines spoken"
+msgstr "Cantidad de líneas habladas"
+
+msgid "First appearance"
+msgstr "Primera aparición"
+
+msgid "Est. duration"
+msgstr "Duración aprox."
+
+msgid "Words"
+msgstr "Palabras"
+
+msgid "Action vs. Dialogue"
+msgstr "Acción vs. Diálogo"
+
+msgid "Day / night scenes"
+msgstr "Escenas de día / noche"
+
+msgid "Day"
+msgstr "Día"
+
+msgid "Night"
+msgstr "Noche"
+
+msgid "Dawn/Dusk"
+msgstr "Amanecer/Atardecer"
+
+msgid "Top characters by dialogue lines"
+msgstr "Personajes principales por líneas de diálogo"
+
+msgid "Scene #"
+msgstr "Escena"
+
+msgid "Heading"
+msgstr "Encabezado"
+
+msgid "Int/Ext"
+msgstr "Int/Ext"
+
+msgid "Time"
+msgstr "Momento"
+
+msgid "% Action"
+msgstr "% Acción"
+
+msgid "Location"
+msgstr "Locación"
+
+msgid "% Script"
+msgstr "% Guion"
+
+msgid "Dialogues"
+msgstr "Diálogos"
+
+msgid "% Dialogue"
+msgstr "% Diálogo"
+
+msgid "Metric"
+msgstr "Métrica"
+
+msgid "Value"
+msgstr "Valor"
+
+msgid "Estimated duration (min)"
+msgstr "Duración estimada (min)"
+
+msgid "Estimated duration"
+msgstr "Duración estimada"
+
+msgid "INT scenes"
+msgstr "Escenas INT"
+
+msgid "EXT scenes"
+msgstr "Escenas EXT"
+
+msgid "INT/EXT scenes"
+msgstr "Escenas INT/EXT"
+
+msgid "Day scenes"
+msgstr "Escenas de día"
+
+msgid "Night scenes"
+msgstr "Escenas de noche"
+
+msgid "lines"
+msgstr "líneas"
+
+msgid "scenes"
+msgstr "escenas"
+
+msgid "dialogues"
+msgstr "diálogos"
+
+msgid "Text files"
+msgstr "Archivos de texto"
+
+msgid "Reports panel"
+msgstr "Panel de informes"

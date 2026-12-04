@@ -9,6 +9,7 @@ from lxml import etree
 import trelby.config as config
 import trelby.gutil as gutil
 import trelby.misc as misc
+import trelby.pdfimport as pdfimport
 import trelby.screenplay as screenplay
 import trelby.titles as titles
 import trelby.util as util
@@ -42,6 +43,39 @@ def _readZipEntryLimited(zfile, name):
     if len(data) > MAX_IMPORT_BYTES:
         raise ValueError("File exceeds maximum allowed size")
     return data
+
+
+def importPDF(fileName: str, frame: wx.Frame) -> Optional[List[Line]]:
+    try:
+        text = pdfimport.extract_pdf_layout_text(fileName)
+    except ValueError as e:
+        wx.MessageBox(
+            _("Error importing PDF:\n\n{}").format(e), _("Error"), wx.OK, frame
+        )
+        return None
+    except OSError as e:
+        wx.MessageBox(
+            _("Error opening PDF file:\n\n{}").format(e), _("Error"), wx.OK, frame
+        )
+        return None
+
+    if not text or not text.strip():
+        wx.MessageBox(
+            _(
+                "Could not extract text from the PDF.\nThe file may be scanned (image-only) or protected."
+            ),
+            _("Error"),
+            wx.OK,
+            frame,
+        )
+        return None
+
+    lines = pdfimport.parse_screenplay_lines(text)
+    if not lines:
+        wx.MessageBox(_("File contains only empty lines."), _("Error"), wx.OK, frame)
+        return None
+
+    return lines
 
 
 # like importTextFile, but for Adobe Story files.

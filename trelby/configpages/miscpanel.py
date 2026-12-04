@@ -88,6 +88,7 @@ class MiscPanel(wx.Panel):
                 "checkOnExport",
                 _("Check script for errors before print, export or compare"),
             ),
+            ("showStartDialog", _("Show start window on startup")),
         ]
 
         self.checkList = wx.CheckListBox(self, -1, size=(-1, 120))

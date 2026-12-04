@@ -17,7 +17,7 @@ else:
 
 TAB_BAR_HEIGHT = 24
 
-version = "2.4.16-es"
+version = "2.4.16-es.02"
 
 
 def init(doWX=True):
@@ -445,6 +445,7 @@ class MyTabCtrl(wx.Window):
                     if self.getPageCount() > 1:
                         self.deletePage(page)
                     else:
+                        panel.showEditor()
                         panel.ctrl.createEmptySp()
                         panel.ctrl.updateScreen()
                 else:

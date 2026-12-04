@@ -166,23 +166,26 @@ class MyCtrl(wx.Control):
 
     def importFile(self, fileName):
         titlePages = False
-        if fileName.endswith("fdx"):
+        lowerName = fileName.lower()
+        if lowerName.endswith(".pdf"):
+            lines = myimport.importPDF(fileName, self.gd.mainFrame)
+        elif lowerName.endswith(".fdx"):
             lines = myimport.importFDX(fileName, self.gd.mainFrame)
-        elif fileName.endswith("celtx"):
+        elif lowerName.endswith(".celtx"):
             lines = myimport.importCeltx(fileName, self.gd.mainFrame)
-        elif fileName.endswith("astx"):
+        elif lowerName.endswith(".astx"):
             lines = myimport.importAstx(fileName, self.gd.mainFrame)
-        elif fileName.endswith("fountain"):
+        elif lowerName.endswith(".fountain"):
             lines, titlePages = myimport.importFountain(
                 fileName, self.gd.mainFrame, self.sp.titles.pages
             )
-        elif fileName.endswith("fadein"):
+        elif lowerName.endswith(".fadein"):
             lines = myimport.importFadein(fileName, self.gd.mainFrame)
         else:
             lines = myimport.importTextFile(fileName, self.gd.mainFrame)
 
         if not lines:
-            return
+            return False
 
         self.createEmptySp()
 
@@ -192,6 +195,7 @@ class MyCtrl(wx.Control):
         self.sp.reformatAll()
         self.sp.paginate()
         self.sp.markChanged(True)
+        return True
 
     # generate exportable text from given screenplay, or None.
     def getExportText(self, sp):
